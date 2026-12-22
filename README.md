@@ -3,7 +3,7 @@
 Repositori dokumentasi praktikum **Keamanan Perangkat Lunak (RPL 5C)** — Program Studi D4 Rekayasa Perangkat Lunak, Jurusan Teknik Informatika, Politeknik Negeri Bengkalis (Dosen Pengampu: Muhammad Asep Subandri, M.Kom).
 
 ## Identitas
-- **Nama / NIM:** Nurul Akma (6304240075)
+- **Nama / NIM:** Tiara Silvia (6304240075)
 - **Anggota Kelompok (Bab 1):** Sri Salmia Pahma (6304240063) & 6304240075
 - **Kelas:** RPL 5C
 - **Aplikasi Latihan:** OWASP Juice Shop (Docker lokal, `http://127.0.0.1:3000`)
